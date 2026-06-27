@@ -79,6 +79,7 @@ var modules = map[string]func(*powerline) []pwl.Segment{
 	"docker-context":      segmentDockerContext,
 	"dotenv":              segmentDotEnv,
 	"azure":               segmentAzure,
+	"codehome":            segmentCodehome,
 	"duration":            segmentDuration,
 	"exit":                segmentExitCode,
 	"fossil":              segmentFossil,
